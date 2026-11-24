@@ -5,7 +5,7 @@
 #' Air Quality Information System
 #' \href{https://sinaica.inecc.gob.mx}{SINAICA}.
 #'
-#' @format A data frame with 341 rows and 26 variables:
+#' @format A data frame object:
 #' \describe{
 #'   \item{station_id}{Numeric code of the station}
 #'   \item{station_name}{Name of the station}
@@ -48,7 +48,7 @@ NULL
 #'
 #'
 #'
-#' @format A data frame with 55 rows and 2 variables:
+#' @format A data frame object:
 #' \describe{
 #'   \item{param_code}{Abbreviation of the air quality parameter}
 #'   \item{param_name}{Name of the air quality parameter}
