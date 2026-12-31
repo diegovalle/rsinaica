@@ -1,3 +1,5 @@
+# rsinaica (development version)
+
 # rsinaica 1.2.1
 
 * Update the `stations_sinaica` data.frame to include a new station:
